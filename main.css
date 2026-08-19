@@ -1,4 +1,13 @@
+* {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #1a1a1a;
+}
 
 h1 {
   font-size: 40px;
@@ -15,10 +24,35 @@ p {
   font-size: 14px;
   font-family: Arial
 }
-div {
- background-color: darkcyan;
- text-align: right;
+
+
+.site-header {
+  background-color: darkcyan;
+  text-align: right;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
 }
+
+.site-header img {
+  display: block;
+  border-radius: 4px;
+  order: 2;
+  margin-left: auto;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
 table {
   border-collapse: collapse;
 }
@@ -30,3 +64,25 @@ th, td {
   font-family: Arial
 }
 tr:nth-child(odd) {background-color: #f2f2f2;}
+
+a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 18px;
+  background-color: #00263e;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-family: Arial;
+}
+a:hover {
+  background-color: #004b7a;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 12px;
+  color: #666;
+  font-family: Arial;
+}
